@@ -6,6 +6,9 @@ const layout=read('_layouts/dashboard.html');
 const tabs=['overview','timeline','map','topics','people','compare','sources'];
 const checkHtml=html=>{
  for(const tab of tabs){assert.ok(html.includes(`id="tab-${tab}"`),`Missing tab ${tab}`);assert.ok(html.includes(`id="panel-${tab}"`),`Missing panel ${tab}`);}
+ assert.match(html, /id="tab-timeline"[^>]* aria-selected="true" tabindex="0">/);
+ assert.match(html, /id="panel-timeline">/);
+ assert.match(html, /id="panel-overview" hidden>/);
  for(const token of ['buildGeography','bindMapInteractions','solarMonthKey','showPerson','dossierBrowser','Vazirmatn','data/archive.json','validateArchive','portraitMeta','entityIcons','assets/media/portraits.json'])assert.ok(html.includes(token),`Missing feature ${token}`);
  assert.match(html,/data:font\/woff2;base64,/);
  assert.doesNotMatch(html,/<script[^>]+src=/i);
@@ -46,6 +49,8 @@ async function app(response,protocol='file:'){
 }
 const offline=await app();
 offline.api.validateArchive(payload);
+assert.equal(offline.api.S.tab,'timeline');
+assert.ok(offline.get('panel-timeline').innerHTML.length>100);
 for(const name of Object.keys(portraits))assert.ok(payload.media.people[name]?.src,'Missing portrait for '+name);
 const image={src:'https://example.test/image.jpg',alt:'تصویر آزمایشی',source:'https://example.test/credit'};
 const mediaProbe=structuredClone(payload);
@@ -124,7 +129,7 @@ assert.equal(future.api.data.length,payload.records.length+1);
 assert.ok(future.api.data.at(-1).places.some(p=>p.id==='rome'&&p.kind==='event'));
 assert.equal(future.api.data.at(-1).monthKey,'1405-10');
 assert.equal(future.api.data.at(-1).planned,true);
-future.api.setTab('timeline');
+assert.equal(future.api.S.tab,'timeline','Timeline must open by default after a data refresh');
 const futureTimeline=future.get('panel-timeline').innerHTML;
 assert.ok(futureTimeline.includes('REGRESSION-TEST'),'Appended newest record must appear on the first timeline page');
 assert.equal(futureTimeline.match(/<small>(\d{4}-\d{2}-\d{2})<\/small>/)?.[1],'2027-01-05','Newest date must lead the timeline');
