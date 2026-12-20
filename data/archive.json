@@ -17,6 +17,20 @@
       "دفتر نخست‌وزیر اسرائیل، بازتاب آسوشیتدپرس؛ اعلام ۲۰۲۶-۱۲-۱۷"
     ],
     [
+      "developments",
+      "2026-12-20",
+      "۲۹ آذر ۱۴۰۵",
+      "MARITIME-20261220-HORMUZ-WEEKEND-TRANSIT-SLOWDOWN",
+      "کپلر و ورتکسا",
+      "اصلاح آرشیوی؛ پیوند به MARITIME-20261214-HORMUZ-TRANSIT-FREIGHT-STS",
+      "اصلاح و ادغام سنجش تردد آخر هفته با رکورد ۱۴ دسامبر",
+      "بازخوانی منبع نشان داد آمار پنج عبور در شنبه، صفر عبور ثبت‌شده در یکشنبه و مقایسه ۳۱ عبور آخر هفته قبل، پیش‌تر در رکورد ۱۴ دسامبر ثبت شده است.",
+      "این ردیف رویداد تازه‌ای را ادعا نمی‌کند؛ شناسه نامزد ۲۰ دسامبر فقط برای حفظ سابقه اصلاح و پیوند به رکورد اصلی نگه داشته شد.\n\nرکورد اصلی و داده‌های مشاهده‌شده در MARITIME-20261214-HORMUZ-TRANSIT-FREIGHT-STS باقی است. انسداد تنگه از این داده‌ها نتیجه‌گیری نمی‌شود و شمارش مضاعف رویداد ممنوع است.\n\nمبدأ رکورد: پایش روزانه ۲۰ دسامبر ۲۰۲۶؛ اصلاح پس از بازخوانی عمومی\n\nتاریخ انتشار/تأیید منبع: بازنشر گزارش رویترز؛ داده‌های کپلر و ورتکسا؛ منبع رکورد اصلی ۱۴ دسامبر ۲۰۲۶",
+      "—",
+      "https://www.gulf-times.com/article/731298/shipping-slows-through-strait-of-hormuz-after-tanker-attacks",
+      "بازنشر گزارش رویترز؛ داده‌های کپلر و ورتکسا؛ منبع رکورد اصلی ۱۴ دسامبر ۲۰۲۶"
+    ],
+    [
       "us",
       "2026-12-20",
       "۲۹ آذر ۱۴۰۵",
@@ -22183,6 +22197,14 @@
         "src": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/circle-alert.svg",
         "alt": "نماد هشدار حادثه؛ تصویر نمادین",
         "source": "https://lucide.dev/icons/circle-alert",
+        "author": "Lucide",
+        "license": "ISC",
+        "licenseUrl": "https://lucide.dev/license"
+      },
+      "اصلاح و ادغام سنجش تردد آخر هفته با رکورد ۱۴ دسامبر": {
+        "src": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/history.svg",
+        "alt": "نماد تاریخچه اصلاح آرشیوی؛ تصویر نمادین",
+        "source": "https://lucide.dev/icons/history",
         "author": "Lucide",
         "license": "ISC",
         "licenseUrl": "https://lucide.dev/license"
