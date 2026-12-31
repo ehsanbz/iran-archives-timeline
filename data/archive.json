@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "records": [
+    [
+      "region",
+      "2026-12-31",
+      "۱۰ دی ۱۴۰۵",
+      "REG-20261231-RIYADH-ALMAJDOUL-INTERCEPTION",
+      "ائتلاف به رهبری عربستان؛ حوثی‌های یمن",
+      "ریاض، عربستان سعودی",
+      "ادعای رهگیری موشک پس از تهدید برج المجدول",
+      "حوثی‌ها درباره هدف قراردادن برج المجدول هشدار دادند؛ ائتلاف سعودی اعلام کرد موشکی را که به سمت منطقه ریاض پرتاب شده بود رهگیری و منهدم کرده است.",
+      "رویترز از نبود گزارش فوری خسارت یا تلفات نوشت؛ این به معنای تأیید نبود خسارت نیست. رهگیری به ائتلاف نسبت داده شد و مستقلاً احراز نشده است.\n\nبازبینی منبع ۳۱ دسامبر ۲۰۲۶ (UTC)",
+      "",
+      "https://www.reuters.com/world/middle-east/yemens-houthis-urge-evacuation-riyadh-commercial-tower-say-it-is-target-2026-12-30/",
+      "رویترز؛ ادعای طرف‌ها، تأیید مستقل نشده"
+    ],
+    [
+      "developments",
+      "2026-12-31",
+      "۱۰ دی ۱۴۰۵",
+      "MARITIME-20261231-OIL-BRENT-WTI-1639",
+      "بازار قراردادهای آتی نفت",
+      "بازار بین‌المللی؛ ۱۶:۳۹ UTC",
+      "افزایش میان‌روزی قیمت آتی برنت و WTI در ۳۱ دسامبر",
+      "رویترز در ۱۶:۳۹ UTC برنت را ۸۹٫۹۶ دلار به ازای هر بشکه (۶٫۶۹٪ افزایش) و WTI را ۸۰٫۹۰ دلار (۶٪ افزایش) گزارش کرد.",
+      "قیمت میان‌روزی قرارداد آتی، نه قیمت تسویه یا نقدی. گزارش‌های سیاسی و کم‌عمقی معاملات از عوامل مورد بحث بودند؛ سهم اثر هر عامل احراز نشده است.\n\nبازبینی منبع ۳۱ دسامبر ۲۰۲۶ (UTC)",
+      "",
+      "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "رویترز؛ داده مشاهده‌شده میان‌روزی"
+    ],
     [
       "developments",
       "2026-12-30",
@@ -23393,6 +23421,14 @@
         "licenseUrl": "https://lucide.dev/license"
       },
       "افت قیمت تسویهٔ قراردادهای آتی برنت و WTI در ۳۰ دسامبر": {
+        "src": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/trending-up.svg",
+        "alt": "نمودار صعودی نمادین بازار نفت؛ بدون دادهٔ قیمت",
+        "source": "https://lucide.dev/icons/trending-up",
+        "author": "Lucide · نمودار نمادین بازار نفت",
+        "license": "ISC",
+        "licenseUrl": "https://lucide.dev/license"
+      },
+      "افزایش میان‌روزی قیمت آتی برنت و WTI در ۳۱ دسامبر": {
         "src": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/trending-up.svg",
         "alt": "نمودار صعودی نمادین بازار نفت؛ بدون دادهٔ قیمت",
         "source": "https://lucide.dev/icons/trending-up",
